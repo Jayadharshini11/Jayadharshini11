@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" role="img" aria-label="JAYADHARSHINI V - MERN Stack Developer and Aspiring AI Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="50%" stop-color="#0B132B" />
+      <stop offset="100%" stop-color="#111D42" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.05" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.04" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.04" />
+    </linearGradient>
+
+    <radialGradient id="glowCenter" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#0E7490" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#050816" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Midnight Navy & Indigo Background -->
+  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="14" fill="url(#glowCenter)" />
+
+  <!-- Subtle Futuristic Grid & Digital Connection Lines -->
+  <g stroke="#3B82F6" stroke-opacity="0.10" stroke-width="1">
+    <line x1="80" y1="60" x2="260" y2="110" />
+    <line x1="260" y1="110" x2="190" y2="230" />
+    <line x1="940" y1="70" x2="1110" y2="130" />
+    <line x1="940" y1="70" x2="1010" y2="240" />
+    <line x1="150" y1="260" x2="420" y2="290" />
+    <line x1="780" y1="290" x2="1060" y2="250" />
+  </g>
+
+  <!-- Flowing Light Waves -->
+  <path fill="url(#waveGrad1)" d="M0,210 C240,150 420,260 660,200 C900,140 1050,230 1200,185 L1200,320 L0,320 Z">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0,210 C240,150 420,260 660,200 C900,140 1050,230 1200,185 L1200,320 L0,320 Z;
+              M0,195 C260,245 450,155 680,215 C910,275 1060,165 1200,205 L1200,320 L0,320 Z;
+              M0,210 C240,150 420,260 660,200 C900,140 1050,230 1200,185 L1200,320 L0,320 Z" />
+  </path>
+
+  <path fill="url(#waveGrad2)" d="M0,240 C280,285 480,185 720,235 C960,285 1080,205 1200,230 L1200,320 L0,320 Z">
+    <animate attributeName="d" dur="14s" repeatCount="indefinite"
+      values="M0,240 C280,285 480,185 720,235 C960,285 1080,205 1200,230 L1200,320 L0,320 Z;
+              M0,225 C260,185 470,275 710,220 C950,165 1090,255 1200,215 L1200,320 L0,320 Z;
+              M0,240 C280,285 480,185 720,235 C960,285 1080,205 1200,230 L1200,320 L0,320 Z" />
+  </path>
+
+  <!-- Subtle Floating Particles & Glowing Dots -->
+  <g fill="#22D3EE">
+    <circle cx="140" cy="75" r="2.2" opacity="0.6">
+      <animate attributeName="cy" values="75;62;75" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3;0.85;0.3" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="290" cy="115" r="1.8" opacity="0.5">
+      <animate attributeName="cy" values="115;102;115" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="930" cy="82" r="2.4" opacity="0.65">
+      <animate attributeName="cy" values="82;68;82" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.35;0.9;0.35" dur="5.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1065" cy="145" r="1.7" opacity="0.5">
+      <animate attributeName="cy" values="145;132;145" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.25;0.7;0.25" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="210" cy="245" r="2" opacity="0.45">
+      <animate attributeName="cy" values="245;232;245" dur="6.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="995" cy="245" r="2" opacity="0.5">
+      <animate attributeName="cy" values="245;230;245" dur="7.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Subtle Top Accent Line -->
+  <line x1="480" y1="58" x2="720" y2="58" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.55" />
+
+  <!-- Main Name: Single Line, Large, Bold, Uppercase -->
+  <text x="600" y="136" text-anchor="middle" fill="#FFFFFF" filter="url(#softGlow)"
+        font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+        font-size="56" font-weight="800" letter-spacing="6">
+    JAYADHARSHINI V
+  </text>
+
+  <!-- Roles -->
+  <text x="600" y="182" text-anchor="middle" fill="#93C5FD"
+        font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+        font-size="16" font-weight="600" letter-spacing="4">
+    MERN STACK DEVELOPER  ·  ASPIRING AI ENGINEER
+  </text>
+
+  <!-- Tagline -->
+  <text x="600" y="222" text-anchor="middle" fill="#CBD5E1"
+        font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+        font-size="14" font-weight="400" letter-spacing="2">
+    Code. Create. Innovate. Evolve.
+  </text>
+</svg>
