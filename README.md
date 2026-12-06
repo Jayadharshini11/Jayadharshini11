@@ -12,7 +12,7 @@
 
 ---
 
-## ✦ BEYOND THE CODE
+## ✦ ABOUT ME
 
 💻 I am a Computer Science and Engineering (Cybersecurity) undergraduate who enjoys transforming ideas into practical digital experiences.
 
