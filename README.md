@@ -85,5 +85,4 @@
 ## Connect
 
 - **GitHub:** [github.com/Jayadharshini11](https://github.com/Jayadharshini11)
-- **LinkedIn:** `[Add your LinkedIn URL]`
-- **Email:** `[Add your email]`
+- **Email:** `[jxdharshini11@gmail.com]`
